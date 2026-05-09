@@ -24,6 +24,7 @@ const AppContextProvider: React.FC<AppContextProviderProps> = ({ children }) => 
       return;
     }
     setWktString(wkt);
+    setErrorWktString(undefined);
     setPoints(
       (wktParsed as GeoJSONPolygon).coordinates[0]
         .slice(0, -1)
